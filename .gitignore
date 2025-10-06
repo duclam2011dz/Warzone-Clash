@@ -1,0 +1,32 @@
+# Ignore Node.js dependencies
+node_modules/
+public/node_modules/
+
+# Ignore TypeScript build output
+dist/
+public/dist/
+
+# Ignore log files and temporary data
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment and cache files
+.env
+.env.local
+.cache/
+.temp/
+
+# Ignore build artifacts
+*.tsbuildinfo
+
+# Ignore IDE/editor configs
+.vscode/
+.idea/
+*.swp

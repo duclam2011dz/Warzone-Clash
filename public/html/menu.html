@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Warzone Clash - Menu</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        />
+        <style>
+            /* Fade-out animation */
+            @keyframes fadeOut {
+                from {
+                    opacity: 1;
+                    filter: blur(0);
+                }
+
+                to {
+                    opacity: 0;
+                    filter: blur(5px);
+                }
+            }
+
+            .fade-out {
+                animation: fadeOut 0.6s ease-in-out forwards;
+            }
+
+            /* Add glow effect to the title */
+            .title-glow {
+                text-shadow:
+                    0 0 10px #84cc16,
+                    0 0 20px #65a30d,
+                    0 0 30px #4d7c0f;
+            }
+
+            /* Smooth button hover */
+            .btn-glow:hover {
+                box-shadow: 0 0 10px currentColor;
+                transform: scale(1.02);
+            }
+        </style>
+    </head>
+
+    <body
+        class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-neutral-900 to-neutral-800 text-white font-sans transition-all duration-500"
+    >
+        <div id="menuContainer" class="text-center transition-opacity duration-500">
+            <h1 class="text-5xl font-bold mb-8 text-lime-400 title-glow drop-shadow-lg">
+                <i class="fa-solid fa-bullseye mr-3"></i>Warzone Clash
+            </h1>
+
+            <div class="w-full max-w-md bg-neutral-800 rounded-xl shadow-2xl p-8 space-y-6">
+                <div class="space-y-4">
+                    <div class="relative">
+                        <i
+                            class="fa-solid fa-id-card absolute left-3 top-3 text-gray-400 pointer-events-none"
+                        ></i>
+                        <input
+                            id="nickname"
+                            type="text"
+                            placeholder="Enter nickname"
+                            class="pl-10 w-full py-2 rounded-md bg-neutral-700 text-white outline-none focus:ring-2 focus:ring-lime-500"
+                        />
+                    </div>
+
+                    <div class="relative">
+                        <i
+                            class="fa-solid fa-network-wired absolute left-3 top-3 text-gray-400 pointer-events-none"
+                        ></i>
+                        <input
+                            id="roomId"
+                            type="text"
+                            placeholder="Enter room ID"
+                            class="pl-10 w-full py-2 rounded-md bg-neutral-700 text-white outline-none focus:ring-2 focus:ring-lime-500"
+                        />
+                    </div>
+                </div>
+
+                <div class="flex flex-col space-y-4 mt-6">
+                    <button
+                        id="playBtn"
+                        class="btn-glow w-full bg-lime-500 hover:bg-lime-600 py-2 rounded-md text-lg font-semibold transition-all duration-150"
+                    >
+                        <i class="fa-solid fa-play mr-2"></i>Play
+                    </button>
+
+                    <button
+                        id="settingsBtn"
+                        class="btn-glow w-full bg-blue-500 hover:bg-blue-600 py-2 rounded-md text-lg font-semibold transition-all duration-150"
+                    >
+                        <i class="fa-solid fa-gear mr-2"></i>Settings
+                    </button>
+
+                    <button
+                        id="quitBtn"
+                        class="btn-glow w-full bg-red-500 hover:bg-red-600 py-2 rounded-md text-lg font-semibold transition-all duration-150"
+                    >
+                        <i class="fa-solid fa-door-open mr-2"></i>Quit
+                    </button>
+                </div>
+            </div>
+
+            <p class="mt-8 text-sm text-gray-400">© 2025 Warzone Clash. All rights reserved.</p>
+        </div>
+
+        <script type="module" src="../dist/src/pages/menu.js"></script>
+    </body>
+</html>
