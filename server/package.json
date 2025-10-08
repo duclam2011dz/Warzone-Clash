@@ -1,0 +1,21 @@
+{
+    "name": "warzone-clash-server",
+    "version": "1.1.0",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon src/index.js"
+    },
+    "keywords": [],
+    "author": "Nguyễn Đức Lâm",
+    "license": "ISC",
+    "description": "Multiplayer server for Warzone Clash (v1.1 pre-alpha)",
+    "dependencies": {
+        "express": "^5.1.0",
+        "ws": "^8.18.3"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    }
+}

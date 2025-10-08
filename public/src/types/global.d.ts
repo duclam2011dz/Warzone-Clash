@@ -1,5 +1,4 @@
 // global.d.ts
-// Dùng để khai báo các type dùng chung trong toàn bộ project "Warzone Clash"
 
 // =======================
 // 🧩 Entity & Game Types
@@ -111,23 +110,3 @@ export type CanvasContext = {
  * Kiểu function dùng cho các phương thức vẽ đơn giản
  */
 export type DrawFn = (x: number, y: number, ...rest: number[]) => void;
-
-// =======================
-// 💾 Data Persistence
-// =======================
-
-/**
- * Thông tin người chơi lưu vào localStorage
- */
-export type PlayerProfile = {
-    nickname: string;
-    roomId: string;
-};
-
-/**
- * Helper type để mô tả các sự kiện emit trong game (nếu sau này có socket)
- */
-export type GameEvent = {
-    type: string;
-    payload?: Record<string, unknown>;
-};
